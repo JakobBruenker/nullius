@@ -1,0 +1,12 @@
+{
+    "recipe":
+    [
+        ["lambent-nil-crushed-nickel-ore", "nullius-crushed-nickel-ore"],
+        ["lambent-nil-nickel-solution", "nullius-nickel-solution"],
+        ["lambent-nil-iron-filings", "nullius-iron-filings"],
+        ["lambent-nil-magnet", "nullius-magnet"],
+        ["lambent-nil-screen", "nullius-screen"],
+        ["lambent-nil-sulfur-hexafluoride", "nullius-sulfur-hexafluoride"]
+    ]
+}
+

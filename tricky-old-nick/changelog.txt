@@ -1,0 +1,149 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.2.5
+Date: 2026.06.19
+
+  Changes:
+    - Fixed a missing item name
+    - Reverted change to Plumbing 2
+---------------------------------------------------------------------------------------------------
+Version: 1.2.4
+Date: 2026.06.14
+
+  Balancing:
+    - Provided two additional solar panels on startup
+  Changes:
+    - Changed the order that some recipes are displayed in technology details
+---------------------------------------------------------------------------------------------------
+Version: 1.2.3
+Date: 2026.05.04
+
+  Bugfixes:
+    - Changed the iron ore prospecting checkpoint so that it is only triggered by mining iron,
+      and moved it before geology 2.
+  Changes:
+    - Made resource description on map generation settings consistent with other resources.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.2
+Date: 2026.04.22
+
+  Changes:
+    - Moved some code from Lambent Nil to this mod.  No change for users.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.1
+Date: 2026.04.19
+
+  Changes:
+    - Updated mod dependency to Nullius 2.0.4
+    - The first power pole recipe becomes obsolete at a later technology
+    - Slightly reduced magnet ingredient in levitation field
+---------------------------------------------------------------------------------------------------
+Version: 1.1.5
+Date: 2026.03.01
+
+  Changes:
+    - Updated for Nullius 2.0.2
+---------------------------------------------------------------------------------------------------
+Version: 1.1.4
+Date: 2026.02.04
+
+  Changes:
+    - Updated for Nullius 2.0.1
+---------------------------------------------------------------------------------------------------
+Version: 1.1.3
+Date: 2025.10.26
+
+  Graphics:
+    - New icon for magnet
+  Changes:
+    - Ignore research multiplier in first fluorine technology
+    - Adjusted nickel 3 recipes to produce 1 product
+    - Moved boxed nickel oxidation to the same tech as boxed iron oxidation
+  Bugfixes:
+    - Fixed a bug that caused map generation settings for nickel ore to be ignored
+    - Fixed name of some boxed recipes
+
+---------------------------------------------------------------------------------------------------
+Version: 1.1.2
+Date: 2025.09.08
+
+  Bugfixes:
+    - Fixed recipe names that were lost in conversion to 2.0
+  Changes:
+    - Merged some recipes and items for better UI sorting in 2.0
+
+---------------------------------------------------------------------------------------------------
+Version: 1.1.1
+Date: 2025.08.30
+
+  Changes:
+    - Compatibility with Factorio 2.0
+    - New fluorine recipes, enabled by the "Fluorapatite" mod setting in the Lambent Nil mod
+    - Added an iron mining checkpoint shortly after players are expected to mine iron
+
+---------------------------------------------------------------------------------------------------
+Version: 0.2.3
+Date: 2025.08.10
+
+  Changes:
+    - New alternate recipe for early geology research
+    - Starting area beings with some volcanic rocks
+    - Landing site has one extra battery
+    - Adjusted speed of some nickel recipes
+
+---------------------------------------------------------------------------------------------------
+Version: 0.2.2
+Date: 2024.02.25
+
+  Bugfixes:
+    - Replace iron wire in optional mods' recipes
+  Changes:
+    - Change displayed order of a technology's unlocks
+
+---------------------------------------------------------------------------------------------------
+Version: 0.2.3
+Date: 2025.08.10
+
+  Changes:
+    - New alternate recipe for early geology research
+    - Starting area beings with some volcanic rocks
+    - Landing site has one extra battery
+    - Adjusted speed of some nickel recipes
+
+---------------------------------------------------------------------------------------------------
+Version: 0.2.2
+Date: 2024.02.25
+
+  Bugfixes:
+    - Replace iron wire in optional mods' recipes
+  Changes:
+    - Change displayed order of a technology's unlocks
+
+---------------------------------------------------------------------------------------------------
+Version: 0.2.1
+Date: 2024.01.27
+
+  Changes:
+    - Make stone brick available earlier
+    - Adjust speed of nickel alloying
+    - Balance ingredients of grid battery 1
+  Graphics:
+    - Fix nickel alloying icon
+
+---------------------------------------------------------------------------------------------------
+Version: 0.2.0
+Date: 2024.01.05
+
+  Bugfixes:
+    - Add some missing boxing and boxed recipes
+    - Fixed inconsistencies between boxed and unboxed recipes
+  Changes:
+    - Hide iron wire
+    - Reduce nickel cost of screen and battery 1
+    - Rebalance to align with Nullius 1.8.6 balancing
+
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2023.11.18
+
+  Major features:
+    - Initial release

@@ -1,0 +1,10 @@
+{
+    "name": "tricky-old-nick",
+    "version": "1.2.5",
+    "factorio_version": "2.0",
+    "title": "Tricky Old Nick",
+    "author": "Lambada Calculist",
+    "description": "In this extension to Nullius, the rare metal nickel, as an easily refined conductive and corrosion-resistant material, underpins production as the android sets out to terraform the planet.  With technological advances, nickel is displaced by aluminum and steel; yet it remains essential for niche applications due to its distinctive magnetic, heat-tolerant, and chemical properties.  This mod makes the early game more challenging.  It is recommended for players who like to play with many ores or who want to replay with a fresh challenge at the outset.",
+    "dependencies": ["nullius >= 2.0.4",
+                     "lambent-nil >= 3.2.4"]
+}
